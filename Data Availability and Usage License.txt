@@ -1,0 +1,46 @@
+Data Availability and Usage License
+
+1. Dataset Description
+
+The original training dataset consists of 350 individual visual motifs extracted from 272 historical Old Shanghai candy wrappers dating from 1950 to 1960.
+
+To address potential intellectual property concerns, 16 images containing recognizable third-party characters were excluded from the publicly released dataset. Consequently, the publicly accessible dataset contains 334 training images.
+
+The repository also includes sample images generated during the LoRA training process. These generated images are provided separately from the training dataset for research reference and methodological transparency.
+
+2. Permitted Use
+
+To the extent that the authors hold the necessary rights and permissions, the released materials may be used for:
+
+- Non-commercial academic research;
+- Educational purposes;
+- Experimental replication and methodological comparison;
+- Non-commercial exploration of historical visual styles and generative design.
+
+Commercial use, commercial redistribution, and incorporation into commercial products require separate authorization from the relevant rights holders.
+
+3. Intellectual Property and Third-Party Rights
+
+The historical candy wrapper materials were obtained from a private collection with the collector's permission. However, such permission does not necessarily extend to underlying copyrights, trademarks, or other third-party intellectual property rights.
+
+The exclusion of the 16 images from the public dataset does not establish that the remaining materials are free of third-party rights. Furthermore, the original LoRA model was trained using the complete dataset of 350 images. Removing images from the publicly released dataset does not remove their potential influence on previously trained model weights.
+
+Users are responsible for independently assessing applicable intellectual property rights and obtaining any necessary permissions before further use.
+
+4. AI-Generated Images
+
+The generated images are provided as experimental research outputs rather than historically accurate reconstructions or copyright-cleared commercial design assets.
+
+Low image similarity scores do not establish the absence of copyright or trademark concerns. Users should carefully review generated outputs for recognizable third-party characters, trademarks, and other potentially protected visual elements.
+
+5. Attribution
+
+Users who employ the released materials in academic research, publications, or educational activities are requested to acknowledge the original study and cite this repository:
+
+https://github.com/zyz95474-ctrl/Candy-Wrappers
+
+ 6. Disclaimer
+
+The materials are provided "as is" for research and educational purposes, without warranties regarding historical accuracy, copyright status, non-infringement, or suitability for commercial applications.
+
+This notice does not grant rights that the authors do not hold, nor does it override applicable third-party rights or licensing requirements.
